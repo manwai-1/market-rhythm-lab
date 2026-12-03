@@ -52,17 +52,19 @@ function Paragraphs({ lines }: { lines: string[] }) {
 export function MethodologyDialog({
   open,
   onOpenChange,
+  onCloseAutoFocus,
   report,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
+  onCloseAutoFocus: (event: Event) => void;
   report: LoadState<RhythmReport>;
 }) {
   const rows = report.state === "ready" ? report.data.methodology.event_coverage : [];
 
   return (
     <Dialog modal open={open} onOpenChange={onOpenChange}>
-      <DialogContent aria-describedby="methodology-description">
+      <DialogContent aria-describedby="methodology-description" onCloseAutoFocus={onCloseAutoFocus}>
         <DialogHeader>
           <DialogTitle>計算方法</DialogTitle>
           <DialogDescription id="methodology-description">

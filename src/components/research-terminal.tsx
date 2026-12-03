@@ -36,9 +36,10 @@ export function ResearchTerminal() {
       <MethodologyDialog
         open={open}
         report={report}
-        onOpenChange={(next) => {
-          setOpen(next);
-          if (!next) opener.current?.focus();
+        onOpenChange={setOpen}
+        onCloseAutoFocus={(event) => {
+          event.preventDefault();
+          opener.current?.focus();
         }}
       />
     </TooltipProvider>

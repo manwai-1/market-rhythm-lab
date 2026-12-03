@@ -1,0 +1,5 @@
+Source Sans 3 (weights 400, 500, 600, 700), Source Code Pro (weights 400, 500, 600),
+and Noto Sans TC (weights 400, 500, 700) are bundled as Traditional Chinese and Latin
+web subsets so the Next.js build does not contact a font CDN.
+
+Each family is licensed under the SIL Open Font License 1.1. See OFL.txt.

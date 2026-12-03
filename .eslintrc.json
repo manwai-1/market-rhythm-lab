@@ -1,0 +1,12 @@
+{
+  "extends": "next/core-web-vitals",
+  "ignorePatterns": [
+    ".next/**",
+    "node_modules/**",
+    "public/**",
+    "scanner/**",
+    "tests/**",
+    "scripts/**",
+    "src/fonts/**"
+  ]
+}

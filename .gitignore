@@ -7,3 +7,7 @@ node_modules/
 *.egg-info/
 .mypy_cache/
 *.json.tmp
+.next/
+out/
+coverage/
+tsconfig.tsbuildinfo

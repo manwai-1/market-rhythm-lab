@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --header-h: 64px;
+}
+
+html,
+body {
+  background: #0a0c0f;
+  color: #ede8df;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.font-stat {
+  font-family: var(--font-source-code), var(--font-noto-sans-tc), sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background: #de8c4a;
+  color: #0a0c0f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/manwai-1/market-rhythm-lab/schema/upcoming_14d.schema.json",
+  "title": "upcoming_14d",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "generated_at",
+    "generated_at_timezone",
+    "display_timezone",
+    "returns_unit",
+    "as_of_session",
+    "horizon_start",
+    "horizon_end",
+    "horizon_dates",
+    "default_asset",
+    "radar_scope",
+    "assets",
+    "windows"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "generated_at": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"},
+    "generated_at_timezone": {"const": "UTC"},
+    "display_timezone": {"const": "Asia/Hong_Kong"},
+    "returns_unit": {"const": "decimal_ratio"},
+    "as_of_session": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "horizon_start": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "horizon_end": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "horizon_dates": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 15,
+      "items": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+    },
+    "default_asset": {"const": "SPY"},
+    "radar_scope": {"const": "cross_asset"},
+    "assets": {
+      "const": ["SPY", "QQQ", "IWM", "^HSI", "GLD", "TLT"]
+    },
+    "windows": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/window"}
+    }
+  },
+  "$defs": {
+    "nullableNumber": {"type": ["number", "null"]},
+    "window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "date",
+        "span_start",
+        "end_date",
+        "asset",
+        "window_type",
+        "bucket",
+        "label_zh",
+        "detail_zh",
+        "classification",
+        "dominant_direction",
+        "win_rate",
+        "median_return",
+        "mean_return",
+        "countdown_days",
+        "sample_count",
+        "stats_scope",
+        "is_quad_witching"
+      ],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "span_start": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "end_date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "asset": {"enum": ["SPY", "QQQ", "IWM", "^HSI", "GLD", "TLT"]},
+        "window_type": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+        "bucket": {"type": "string", "minLength": 1},
+        "label_zh": {"type": "string", "minLength": 1},
+        "detail_zh": {"type": "string", "minLength": 1},
+        "classification": {
+          "anyOf": [
+            {"enum": ["Verified Edge", "Emerging", "Decayed", "Noise"]},
+            {"type": "null"}
+          ]
+        },
+        "dominant_direction": {
+          "anyOf": [{"enum": ["Bull", "Bear"]}, {"type": "null"}]
+        },
+        "win_rate": {"$ref": "#/$defs/nullableNumber"},
+        "median_return": {"$ref": "#/$defs/nullableNumber"},
+        "mean_return": {"$ref": "#/$defs/nullableNumber"},
+        "countdown_days": {"type": "integer", "minimum": 0, "maximum": 14},
+        "sample_count": {"type": "integer", "minimum": 0},
+        "stats_scope": {"enum": ["full", "first_half", "second_half"]},
+        "is_quad_witching": {"type": "boolean"}
+      }
+    }
+  }
+}

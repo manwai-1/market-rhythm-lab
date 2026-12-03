@@ -1,0 +1,10 @@
+{
+  "name": "market-rhythm-lab",
+  "private": true,
+  "description": "Python market-rhythm scanner. Web scripts are an offline stub until the frontend is added.",
+  "scripts": {
+    "lint": "node scripts/web-stub.js lint",
+    "test": "node scripts/web-stub.js test",
+    "build": "node scripts/web-stub.js build"
+  }
+}

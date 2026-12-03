@@ -1,0 +1,1654 @@
+{
+  "version": 1,
+  "description": "Layer-2 event dates. Adding a future study requires a new event object in this file and no code change. us_opex, quarter_end, and hk_futures_expiry are computed by the calendar engine and must not be copied here.",
+  "anchor_alignment": "session_on_or_after",
+  "events": [
+    {
+      "event_id": "fomc",
+      "label_zh": "聯儲局議息（FOMC）",
+      "label_en": "FOMC announcement",
+      "anchor_alignment": "session_on_or_after",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "source_urls": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.federalreserve.gov/monetarypolicy/fomc_historical_year.htm"
+      ],
+      "coverage_note": "US FOMC policy-statement release dates, 2006–2027, from the Federal Reserve. Scheduled meetings use the public statement date (the second day of a two-day meeting, or the only day of a one-day meeting). Unscheduled dates are the release dates of intermeeting FOMC statements linked from the Fed historical materials. Excluded: the cancelled 17–18 March 2020 meeting, and notation votes that published only the Statement on Longer-Run Goals (27 August 2020 and 22 August 2025). 9 December 2026 and every 2027 date are the scheduled decision days on the Fed calendar; the Fed marks those future dates tentative until confirmed at the preceding meeting. The 28 June 2007 statement page prints that release date; its file name is 20070618a.htm.",
+      "occurrences": [
+        {
+          "anchor_date": "2006-01-31",
+          "window_start": "2006-01-31",
+          "window_end": "2006-01-31",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20060131a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2006-03-28",
+          "window_start": "2006-03-28",
+          "window_end": "2006-03-28",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20060328a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2006-05-10",
+          "window_start": "2006-05-10",
+          "window_end": "2006-05-10",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20060510a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2006-06-29",
+          "window_start": "2006-06-29",
+          "window_end": "2006-06-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20060629a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2006-08-08",
+          "window_start": "2006-08-08",
+          "window_end": "2006-08-08",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20060808a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2006-09-20",
+          "window_start": "2006-09-20",
+          "window_end": "2006-09-20",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20060920a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2006-10-25",
+          "window_start": "2006-10-25",
+          "window_end": "2006-10-25",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20061025a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2006-12-12",
+          "window_start": "2006-12-12",
+          "window_end": "2006-12-12",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20061212a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2007-01-31",
+          "window_start": "2007-01-31",
+          "window_end": "2007-01-31",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20070131a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2007-03-21",
+          "window_start": "2007-03-21",
+          "window_end": "2007-03-21",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20070321a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2007-05-09",
+          "window_start": "2007-05-09",
+          "window_end": "2007-05-09",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20070509a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2007-06-28",
+          "window_start": "2007-06-28",
+          "window_end": "2007-06-28",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20070618a.htm",
+          "kind": "scheduled",
+          "note": "The Federal Reserve statement page prints the release date 28 June 2007. Its file name is 20070618a.htm."
+        },
+        {
+          "anchor_date": "2007-08-07",
+          "window_start": "2007-08-07",
+          "window_end": "2007-08-07",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20070807a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2007-08-10",
+          "window_start": "2007-08-10",
+          "window_end": "2007-08-10",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20070810a.htm",
+          "kind": "unscheduled"
+        },
+        {
+          "anchor_date": "2007-08-17",
+          "window_start": "2007-08-17",
+          "window_end": "2007-08-17",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20070817b.htm",
+          "kind": "unscheduled"
+        },
+        {
+          "anchor_date": "2007-09-18",
+          "window_start": "2007-09-18",
+          "window_end": "2007-09-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20070918a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2007-10-31",
+          "window_start": "2007-10-31",
+          "window_end": "2007-10-31",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20071031a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2007-12-11",
+          "window_start": "2007-12-11",
+          "window_end": "2007-12-11",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20071211a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2008-01-22",
+          "window_start": "2008-01-22",
+          "window_end": "2008-01-22",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20080122b.htm",
+          "kind": "unscheduled"
+        },
+        {
+          "anchor_date": "2008-01-30",
+          "window_start": "2008-01-30",
+          "window_end": "2008-01-30",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20080130a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2008-03-11",
+          "window_start": "2008-03-11",
+          "window_end": "2008-03-11",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20080311a.htm",
+          "kind": "unscheduled"
+        },
+        {
+          "anchor_date": "2008-03-18",
+          "window_start": "2008-03-18",
+          "window_end": "2008-03-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20080318a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2008-04-30",
+          "window_start": "2008-04-30",
+          "window_end": "2008-04-30",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20080430a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2008-06-25",
+          "window_start": "2008-06-25",
+          "window_end": "2008-06-25",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20080625a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2008-08-05",
+          "window_start": "2008-08-05",
+          "window_end": "2008-08-05",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20080805a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2008-09-16",
+          "window_start": "2008-09-16",
+          "window_end": "2008-09-16",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20080916a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2008-10-08",
+          "window_start": "2008-10-08",
+          "window_end": "2008-10-08",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20081008a.htm",
+          "kind": "unscheduled"
+        },
+        {
+          "anchor_date": "2008-10-29",
+          "window_start": "2008-10-29",
+          "window_end": "2008-10-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20081029a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2008-12-16",
+          "window_start": "2008-12-16",
+          "window_end": "2008-12-16",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20081216b.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2009-01-28",
+          "window_start": "2009-01-28",
+          "window_end": "2009-01-28",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20090128a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2009-03-18",
+          "window_start": "2009-03-18",
+          "window_end": "2009-03-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20090318a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2009-04-29",
+          "window_start": "2009-04-29",
+          "window_end": "2009-04-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20090429a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2009-06-24",
+          "window_start": "2009-06-24",
+          "window_end": "2009-06-24",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20090624a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2009-08-12",
+          "window_start": "2009-08-12",
+          "window_end": "2009-08-12",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20090812a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2009-09-23",
+          "window_start": "2009-09-23",
+          "window_end": "2009-09-23",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20090923a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2009-11-04",
+          "window_start": "2009-11-04",
+          "window_end": "2009-11-04",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20091104a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2009-12-16",
+          "window_start": "2009-12-16",
+          "window_end": "2009-12-16",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20091216a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2010-01-27",
+          "window_start": "2010-01-27",
+          "window_end": "2010-01-27",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20100127a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2010-03-16",
+          "window_start": "2010-03-16",
+          "window_end": "2010-03-16",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20100316a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2010-04-28",
+          "window_start": "2010-04-28",
+          "window_end": "2010-04-28",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20100428a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2010-05-09",
+          "window_start": "2010-05-09",
+          "window_end": "2010-05-09",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20100509a.htm",
+          "kind": "unscheduled"
+        },
+        {
+          "anchor_date": "2010-06-23",
+          "window_start": "2010-06-23",
+          "window_end": "2010-06-23",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20100623a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2010-08-10",
+          "window_start": "2010-08-10",
+          "window_end": "2010-08-10",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20100810a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2010-09-21",
+          "window_start": "2010-09-21",
+          "window_end": "2010-09-21",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20100921a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2010-11-03",
+          "window_start": "2010-11-03",
+          "window_end": "2010-11-03",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20101103a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2010-12-14",
+          "window_start": "2010-12-14",
+          "window_end": "2010-12-14",
+          "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20101214a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2011-01-26",
+          "window_start": "2011-01-26",
+          "window_end": "2011-01-26",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20110126a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2011-03-15",
+          "window_start": "2011-03-15",
+          "window_end": "2011-03-15",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20110315a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2011-04-27",
+          "window_start": "2011-04-27",
+          "window_end": "2011-04-27",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20110427a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2011-06-22",
+          "window_start": "2011-06-22",
+          "window_end": "2011-06-22",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20110622a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2011-08-09",
+          "window_start": "2011-08-09",
+          "window_end": "2011-08-09",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20110809a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2011-09-21",
+          "window_start": "2011-09-21",
+          "window_end": "2011-09-21",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20110921a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2011-11-02",
+          "window_start": "2011-11-02",
+          "window_end": "2011-11-02",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20111102a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2011-12-13",
+          "window_start": "2011-12-13",
+          "window_end": "2011-12-13",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20111213a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2012-01-25",
+          "window_start": "2012-01-25",
+          "window_end": "2012-01-25",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20120125a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2012-03-13",
+          "window_start": "2012-03-13",
+          "window_end": "2012-03-13",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20120313a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2012-04-25",
+          "window_start": "2012-04-25",
+          "window_end": "2012-04-25",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20120425a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2012-06-20",
+          "window_start": "2012-06-20",
+          "window_end": "2012-06-20",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20120620a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2012-08-01",
+          "window_start": "2012-08-01",
+          "window_end": "2012-08-01",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20120801a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2012-09-13",
+          "window_start": "2012-09-13",
+          "window_end": "2012-09-13",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20120913a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2012-10-24",
+          "window_start": "2012-10-24",
+          "window_end": "2012-10-24",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20121024a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2012-12-12",
+          "window_start": "2012-12-12",
+          "window_end": "2012-12-12",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20121212a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2013-01-30",
+          "window_start": "2013-01-30",
+          "window_end": "2013-01-30",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20130130a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2013-03-20",
+          "window_start": "2013-03-20",
+          "window_end": "2013-03-20",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20130320a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2013-05-01",
+          "window_start": "2013-05-01",
+          "window_end": "2013-05-01",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20130501a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2013-06-19",
+          "window_start": "2013-06-19",
+          "window_end": "2013-06-19",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20130619a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2013-07-31",
+          "window_start": "2013-07-31",
+          "window_end": "2013-07-31",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20130731a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2013-09-18",
+          "window_start": "2013-09-18",
+          "window_end": "2013-09-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20130918a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2013-10-30",
+          "window_start": "2013-10-30",
+          "window_end": "2013-10-30",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20131030a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2013-12-18",
+          "window_start": "2013-12-18",
+          "window_end": "2013-12-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20131218a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2014-01-29",
+          "window_start": "2014-01-29",
+          "window_end": "2014-01-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20140129a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2014-03-19",
+          "window_start": "2014-03-19",
+          "window_end": "2014-03-19",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20140319a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2014-04-30",
+          "window_start": "2014-04-30",
+          "window_end": "2014-04-30",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20140430a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2014-06-18",
+          "window_start": "2014-06-18",
+          "window_end": "2014-06-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20140618a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2014-07-30",
+          "window_start": "2014-07-30",
+          "window_end": "2014-07-30",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20140730a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2014-09-17",
+          "window_start": "2014-09-17",
+          "window_end": "2014-09-17",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20140917a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2014-10-29",
+          "window_start": "2014-10-29",
+          "window_end": "2014-10-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20141029a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2014-12-17",
+          "window_start": "2014-12-17",
+          "window_end": "2014-12-17",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20141217a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2015-01-28",
+          "window_start": "2015-01-28",
+          "window_end": "2015-01-28",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20150128a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2015-03-18",
+          "window_start": "2015-03-18",
+          "window_end": "2015-03-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20150318a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2015-04-29",
+          "window_start": "2015-04-29",
+          "window_end": "2015-04-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20150429a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2015-06-17",
+          "window_start": "2015-06-17",
+          "window_end": "2015-06-17",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20150617a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2015-07-29",
+          "window_start": "2015-07-29",
+          "window_end": "2015-07-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20150729a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2015-09-17",
+          "window_start": "2015-09-17",
+          "window_end": "2015-09-17",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20150917a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2015-10-28",
+          "window_start": "2015-10-28",
+          "window_end": "2015-10-28",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20151028a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2015-12-16",
+          "window_start": "2015-12-16",
+          "window_end": "2015-12-16",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20151216a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2016-01-27",
+          "window_start": "2016-01-27",
+          "window_end": "2016-01-27",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2016-03-16",
+          "window_start": "2016-03-16",
+          "window_end": "2016-03-16",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160316a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2016-04-27",
+          "window_start": "2016-04-27",
+          "window_end": "2016-04-27",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160427a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2016-06-15",
+          "window_start": "2016-06-15",
+          "window_end": "2016-06-15",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160615a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2016-07-27",
+          "window_start": "2016-07-27",
+          "window_end": "2016-07-27",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160727a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2016-09-21",
+          "window_start": "2016-09-21",
+          "window_end": "2016-09-21",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160921a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2016-11-02",
+          "window_start": "2016-11-02",
+          "window_end": "2016-11-02",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161102a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2016-12-14",
+          "window_start": "2016-12-14",
+          "window_end": "2016-12-14",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2017-02-01",
+          "window_start": "2017-02-01",
+          "window_end": "2017-02-01",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2017-03-15",
+          "window_start": "2017-03-15",
+          "window_end": "2017-03-15",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170315a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2017-05-03",
+          "window_start": "2017-05-03",
+          "window_end": "2017-05-03",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170503a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2017-06-14",
+          "window_start": "2017-06-14",
+          "window_end": "2017-06-14",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2017-07-26",
+          "window_start": "2017-07-26",
+          "window_end": "2017-07-26",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170726a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2017-09-20",
+          "window_start": "2017-09-20",
+          "window_end": "2017-09-20",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170920a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2017-11-01",
+          "window_start": "2017-11-01",
+          "window_end": "2017-11-01",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171101a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2017-12-13",
+          "window_start": "2017-12-13",
+          "window_end": "2017-12-13",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171213a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2018-01-31",
+          "window_start": "2018-01-31",
+          "window_end": "2018-01-31",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2018-03-21",
+          "window_start": "2018-03-21",
+          "window_end": "2018-03-21",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180321a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2018-05-02",
+          "window_start": "2018-05-02",
+          "window_end": "2018-05-02",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180502a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2018-06-13",
+          "window_start": "2018-06-13",
+          "window_end": "2018-06-13",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180613a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2018-08-01",
+          "window_start": "2018-08-01",
+          "window_end": "2018-08-01",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180801a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2018-09-26",
+          "window_start": "2018-09-26",
+          "window_end": "2018-09-26",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180926a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2018-11-08",
+          "window_start": "2018-11-08",
+          "window_end": "2018-11-08",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181108a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2018-12-19",
+          "window_start": "2018-12-19",
+          "window_end": "2018-12-19",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181219a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2019-01-30",
+          "window_start": "2019-01-30",
+          "window_end": "2019-01-30",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2019-03-20",
+          "window_start": "2019-03-20",
+          "window_end": "2019-03-20",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190320a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2019-05-01",
+          "window_start": "2019-05-01",
+          "window_end": "2019-05-01",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190501a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2019-06-19",
+          "window_start": "2019-06-19",
+          "window_end": "2019-06-19",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190619a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2019-07-31",
+          "window_start": "2019-07-31",
+          "window_end": "2019-07-31",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190731a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2019-09-18",
+          "window_start": "2019-09-18",
+          "window_end": "2019-09-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190918a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2019-10-11",
+          "window_start": "2019-10-11",
+          "window_end": "2019-10-11",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+          "kind": "unscheduled",
+          "note": "Unscheduled 4 October 2019 action. The Fed historical page labels the 11 October 2019 release as the statement."
+        },
+        {
+          "anchor_date": "2019-10-30",
+          "window_start": "2019-10-30",
+          "window_end": "2019-10-30",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191030a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2019-12-11",
+          "window_start": "2019-12-11",
+          "window_end": "2019-12-11",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191211a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2020-01-29",
+          "window_start": "2020-01-29",
+          "window_end": "2020-01-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200129a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2020-03-03",
+          "window_start": "2020-03-03",
+          "window_end": "2020-03-03",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+          "kind": "unscheduled",
+          "note": "Unscheduled 2 March 2020 meeting. The Fed page says the statement was released 3 March 2020."
+        },
+        {
+          "anchor_date": "2020-03-15",
+          "window_start": "2020-03-15",
+          "window_end": "2020-03-15",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+          "kind": "unscheduled",
+          "note": "Unscheduled meeting and statement on Sunday 15 March 2020."
+        },
+        {
+          "anchor_date": "2020-03-23",
+          "window_start": "2020-03-23",
+          "window_end": "2020-03-23",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323a.htm",
+          "kind": "unscheduled",
+          "note": "Notation vote that released an FOMC policy statement on 23 March 2020."
+        },
+        {
+          "anchor_date": "2020-04-29",
+          "window_start": "2020-04-29",
+          "window_end": "2020-04-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200429a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2020-06-10",
+          "window_start": "2020-06-10",
+          "window_end": "2020-06-10",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200610a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2020-07-29",
+          "window_start": "2020-07-29",
+          "window_end": "2020-07-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2020-09-16",
+          "window_start": "2020-09-16",
+          "window_end": "2020-09-16",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200916a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2020-11-05",
+          "window_start": "2020-11-05",
+          "window_end": "2020-11-05",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201105a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2020-12-16",
+          "window_start": "2020-12-16",
+          "window_end": "2020-12-16",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201216a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2021-01-27",
+          "window_start": "2021-01-27",
+          "window_end": "2021-01-27",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2021-03-17",
+          "window_start": "2021-03-17",
+          "window_end": "2021-03-17",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210317a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2021-04-28",
+          "window_start": "2021-04-28",
+          "window_end": "2021-04-28",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2021-06-16",
+          "window_start": "2021-06-16",
+          "window_end": "2021-06-16",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2021-07-28",
+          "window_start": "2021-07-28",
+          "window_end": "2021-07-28",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2021-09-22",
+          "window_start": "2021-09-22",
+          "window_end": "2021-09-22",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210922a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2021-11-03",
+          "window_start": "2021-11-03",
+          "window_end": "2021-11-03",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2021-12-15",
+          "window_start": "2021-12-15",
+          "window_end": "2021-12-15",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2022-01-26",
+          "window_start": "2022-01-26",
+          "window_end": "2022-01-26",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2022-03-16",
+          "window_start": "2022-03-16",
+          "window_end": "2022-03-16",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2022-05-04",
+          "window_start": "2022-05-04",
+          "window_end": "2022-05-04",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2022-06-15",
+          "window_start": "2022-06-15",
+          "window_end": "2022-06-15",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2022-07-27",
+          "window_start": "2022-07-27",
+          "window_end": "2022-07-27",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2022-09-21",
+          "window_start": "2022-09-21",
+          "window_end": "2022-09-21",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2022-11-02",
+          "window_start": "2022-11-02",
+          "window_end": "2022-11-02",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2022-12-14",
+          "window_start": "2022-12-14",
+          "window_end": "2022-12-14",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2023-02-01",
+          "window_start": "2023-02-01",
+          "window_end": "2023-02-01",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2023-03-22",
+          "window_start": "2023-03-22",
+          "window_end": "2023-03-22",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2023-05-03",
+          "window_start": "2023-05-03",
+          "window_end": "2023-05-03",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2023-06-14",
+          "window_start": "2023-06-14",
+          "window_end": "2023-06-14",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2023-07-26",
+          "window_start": "2023-07-26",
+          "window_end": "2023-07-26",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2023-09-20",
+          "window_start": "2023-09-20",
+          "window_end": "2023-09-20",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2023-11-01",
+          "window_start": "2023-11-01",
+          "window_end": "2023-11-01",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231101a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2023-12-13",
+          "window_start": "2023-12-13",
+          "window_end": "2023-12-13",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2024-01-31",
+          "window_start": "2024-01-31",
+          "window_end": "2024-01-31",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2024-03-20",
+          "window_start": "2024-03-20",
+          "window_end": "2024-03-20",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2024-05-01",
+          "window_start": "2024-05-01",
+          "window_end": "2024-05-01",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2024-06-12",
+          "window_start": "2024-06-12",
+          "window_end": "2024-06-12",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2024-07-31",
+          "window_start": "2024-07-31",
+          "window_end": "2024-07-31",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2024-09-18",
+          "window_start": "2024-09-18",
+          "window_end": "2024-09-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2024-11-07",
+          "window_start": "2024-11-07",
+          "window_end": "2024-11-07",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2024-12-18",
+          "window_start": "2024-12-18",
+          "window_end": "2024-12-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2025-01-29",
+          "window_start": "2025-01-29",
+          "window_end": "2025-01-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2025-03-19",
+          "window_start": "2025-03-19",
+          "window_end": "2025-03-19",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2025-05-07",
+          "window_start": "2025-05-07",
+          "window_end": "2025-05-07",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250507a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2025-06-18",
+          "window_start": "2025-06-18",
+          "window_end": "2025-06-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250618a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2025-07-30",
+          "window_start": "2025-07-30",
+          "window_end": "2025-07-30",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2025-09-17",
+          "window_start": "2025-09-17",
+          "window_end": "2025-09-17",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2025-10-29",
+          "window_start": "2025-10-29",
+          "window_end": "2025-10-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2025-12-10",
+          "window_start": "2025-12-10",
+          "window_end": "2025-12-10",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2026-01-28",
+          "window_start": "2026-01-28",
+          "window_end": "2026-01-28",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2026-03-18",
+          "window_start": "2026-03-18",
+          "window_end": "2026-03-18",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2026-04-29",
+          "window_start": "2026-04-29",
+          "window_end": "2026-04-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2026-06-17",
+          "window_start": "2026-06-17",
+          "window_end": "2026-06-17",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2026-07-29",
+          "window_start": "2026-07-29",
+          "window_end": "2026-07-29",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2026-09-16",
+          "window_start": "2026-09-16",
+          "window_end": "2026-09-16",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2026-10-28",
+          "window_start": "2026-10-28",
+          "window_end": "2026-10-28",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "kind": "scheduled"
+        },
+        {
+          "anchor_date": "2026-12-09",
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-09",
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "kind": "scheduled_pending",
+          "note": "Scheduled 8-9 December 2026 meeting. The decision day is the 9th. No statement file was published on the Fed calendar page as of 3 December 2026."
+        },
+        {
+          "anchor_date": "2027-01-27",
+          "window_start": "2027-01-27",
+          "window_end": "2027-01-27",
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "kind": "scheduled_pending",
+          "note": "Scheduled decision day from the Federal Reserve 2027 FOMC calendar. The Fed says each future date is tentative until confirmed at the preceding meeting."
+        },
+        {
+          "anchor_date": "2027-03-17",
+          "window_start": "2027-03-17",
+          "window_end": "2027-03-17",
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "kind": "scheduled_pending",
+          "note": "Scheduled decision day from the Federal Reserve 2027 FOMC calendar. The Fed says each future date is tentative until confirmed at the preceding meeting."
+        },
+        {
+          "anchor_date": "2027-04-28",
+          "window_start": "2027-04-28",
+          "window_end": "2027-04-28",
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "kind": "scheduled_pending",
+          "note": "Scheduled decision day from the Federal Reserve 2027 FOMC calendar. The Fed says each future date is tentative until confirmed at the preceding meeting."
+        },
+        {
+          "anchor_date": "2027-06-09",
+          "window_start": "2027-06-09",
+          "window_end": "2027-06-09",
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "kind": "scheduled_pending",
+          "note": "Scheduled decision day from the Federal Reserve 2027 FOMC calendar. The Fed says each future date is tentative until confirmed at the preceding meeting."
+        },
+        {
+          "anchor_date": "2027-07-28",
+          "window_start": "2027-07-28",
+          "window_end": "2027-07-28",
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "kind": "scheduled_pending",
+          "note": "Scheduled decision day from the Federal Reserve 2027 FOMC calendar. The Fed says each future date is tentative until confirmed at the preceding meeting."
+        },
+        {
+          "anchor_date": "2027-09-15",
+          "window_start": "2027-09-15",
+          "window_end": "2027-09-15",
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "kind": "scheduled_pending",
+          "note": "Scheduled decision day from the Federal Reserve 2027 FOMC calendar. The Fed says each future date is tentative until confirmed at the preceding meeting."
+        },
+        {
+          "anchor_date": "2027-10-27",
+          "window_start": "2027-10-27",
+          "window_end": "2027-10-27",
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "kind": "scheduled_pending",
+          "note": "Scheduled 26-27 October 2027 meeting, labeled Monetary Policy Strategy Meeting on the Fed calendar. The decision day used here is the 27th."
+        },
+        {
+          "anchor_date": "2027-11-17",
+          "window_start": "2027-11-17",
+          "window_end": "2027-11-17",
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "kind": "scheduled_pending",
+          "note": "Scheduled decision day from the Federal Reserve 2027 FOMC calendar. The Fed says each future date is tentative until confirmed at the preceding meeting."
+        }
+      ]
+    },
+    {
+      "event_id": "lunar_new_year",
+      "label_zh": "農曆新年",
+      "label_en": "Lunar New Year",
+      "anchor_alignment": "session_on_or_after",
+      "source_url": "https://www.hkex.com.hk/News/HKEX-Calendar?sc_lang=en",
+      "source_urls": [
+        "https://www.hkex.com.hk/News/HKEX-Calendar?sc_lang=en",
+        "https://web.archive.org/web/20051120114139/http://www.hkex.com.hk/tradinfo/tradcal/caln06e.htm",
+        "https://web.archive.org/web/20060810053300/http://www.hkex.com.hk/tradinfo/tradcal/caln07.htm",
+        "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2007/dmd_123_07_e",
+        "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/hkfe/2008/dmd_124_08_e",
+        "https://web.archive.org/web/20090814141720/http://www.hkex.com.hk/tradinfo/tradcal/nont10.htm",
+        "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2010/ctmo02010e",
+        "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2011/ctmo01811e",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2012/DMD_063_12_e.pdf",
+        "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2013/ct01013e",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2014/CT01714E.pdf",
+        "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2015/ct03915e",
+        "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2016/ct01716e",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2017/CT03817E.pdf",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2018/CT05318E.pdf",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2019/ce_SEHK_CT_044_2019.pdf",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2020/ce_SEHK_CT_038_2020.pdf",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2021/ce_SEHK_CT_082_2021.pdf",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2022/ce_SEHK_CT_058_2022.pdf",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2023/ce_SEHK_CT_079_2023.pdf",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2024/ce_SEHK_CT_063_2024.pdf",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/ce_SEHK_CT_075_2025.pdf",
+        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_077_2026.pdf"
+      ],
+      "coverage_note": "Hong Kong securities-market Lunar New Year full-closure windows, 2006–2027, transcribed from HKEX holiday schedules and participant circulars. The anchor is the first official Lunar New Year holiday date. window_start through window_end includes any weekend that falls between the first and last named holiday. A half-day Lunar New Year eve is a trading day and is not part of the closure. Each occurrence cites the HKEX page it was read from. Dates were not estimated.",
+      "occurrences": [
+        {
+          "anchor_date": "2006-01-28",
+          "window_start": "2006-01-28",
+          "window_end": "2006-01-31",
+          "holiday_dates": [
+            "2006-01-28",
+            "2006-01-30",
+            "2006-01-31"
+          ],
+          "source_url": "https://web.archive.org/web/20051120114139/http://www.hkex.com.hk/tradinfo/tradcal/caln06e.htm",
+          "kind": "hkex_full_closure",
+          "note": "HKEX non-trading days for 2006: the day preceding Lunar New Year's Day, the second day, and the third day."
+        },
+        {
+          "anchor_date": "2007-02-17",
+          "window_start": "2007-02-17",
+          "window_end": "2007-02-20",
+          "holiday_dates": [
+            "2007-02-17",
+            "2007-02-19",
+            "2007-02-20"
+          ],
+          "source_url": "https://web.archive.org/web/20060810053300/http://www.hkex.com.hk/tradinfo/tradcal/caln07.htm",
+          "kind": "hkex_full_closure",
+          "note": "HKEX non-trading days for 2007, page updated 25 April 2006: the day preceding Lunar New Year's Day, the second day, and the third day."
+        },
+        {
+          "anchor_date": "2008-02-07",
+          "window_start": "2008-02-07",
+          "window_end": "2008-02-08",
+          "holiday_dates": [
+            "2008-02-07",
+            "2008-02-08"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2007/dmd_123_07_e",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular DMD/123/07, holiday schedule for stock options for 2008. Half-day eve 6 February 2008.",
+          "half_day_eve": "2008-02-06"
+        },
+        {
+          "anchor_date": "2009-01-26",
+          "window_start": "2009-01-26",
+          "window_end": "2009-01-28",
+          "holiday_dates": [
+            "2009-01-26",
+            "2009-01-27",
+            "2009-01-28"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/hkfe/2008/dmd_124_08_e",
+          "kind": "hkex_full_closure",
+          "note": "HKFE circular DMD/124/08 holiday schedule for 2009. The same three dates are repeated on the HKEX 2010 holiday page archived at https://web.archive.org/web/20090814141720/http://www.hkex.com.hk/tradinfo/tradcal/nont10.htm."
+        },
+        {
+          "anchor_date": "2010-02-15",
+          "window_start": "2010-02-15",
+          "window_end": "2010-02-16",
+          "holiday_dates": [
+            "2010-02-15",
+            "2010-02-16"
+          ],
+          "source_url": "https://web.archive.org/web/20090814141720/http://www.hkex.com.hk/tradinfo/tradcal/nont10.htm",
+          "kind": "hkex_full_closure",
+          "note": "HKEX holiday schedule page for 2010: second and third days of Lunar New Year. SEOCH circular DCRM/SEOCH/012/2010 says the traded options market was closed 15 to 16 February 2010. HKEX's 23 December 2009 news release says 12 February 2010 was a normal trading day."
+        },
+        {
+          "anchor_date": "2011-02-03",
+          "window_start": "2011-02-03",
+          "window_end": "2011-02-04",
+          "holiday_dates": [
+            "2011-02-03",
+            "2011-02-04"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2010/ctmo02010e",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CMD/TMO/020/10, securities market holiday schedule for 2011. Half-day eve 2 February 2011.",
+          "half_day_eve": "2011-02-02"
+        },
+        {
+          "anchor_date": "2012-01-23",
+          "window_start": "2012-01-23",
+          "window_end": "2012-01-25",
+          "holiday_dates": [
+            "2012-01-23",
+            "2012-01-24",
+            "2012-01-25"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2011/ctmo01811e",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CMD/TMO/018/11, securities market holiday schedule for 2012."
+        },
+        {
+          "anchor_date": "2013-02-11",
+          "window_start": "2013-02-11",
+          "window_end": "2013-02-13",
+          "holiday_dates": [
+            "2013-02-11",
+            "2013-02-12",
+            "2013-02-13"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2012/DMD_063_12_e.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular DMD/063/12, holiday schedule for stock options for 2013: second, third, and fourth days."
+        },
+        {
+          "anchor_date": "2014-01-31",
+          "window_start": "2014-01-31",
+          "window_end": "2014-02-03",
+          "holiday_dates": [
+            "2014-01-31",
+            "2014-02-03"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2013/ct01013e",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/010/13, securities market holiday schedule for 2014. Half-day eve 30 January 2014.",
+          "half_day_eve": "2014-01-30"
+        },
+        {
+          "anchor_date": "2015-02-19",
+          "window_start": "2015-02-19",
+          "window_end": "2015-02-20",
+          "holiday_dates": [
+            "2015-02-19",
+            "2015-02-20"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2014/CT01714E.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/017/14, securities market holiday schedule for 2015. Half-day eve 18 February 2015.",
+          "half_day_eve": "2015-02-18"
+        },
+        {
+          "anchor_date": "2016-02-08",
+          "window_start": "2016-02-08",
+          "window_end": "2016-02-10",
+          "holiday_dates": [
+            "2016-02-08",
+            "2016-02-09",
+            "2016-02-10"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2015/ct03915e",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/039/15, securities market holiday schedule for 2016. The circular says there is no half-day trading day in 2016."
+        },
+        {
+          "anchor_date": "2017-01-30",
+          "window_start": "2017-01-30",
+          "window_end": "2017-01-31",
+          "holiday_dates": [
+            "2017-01-30",
+            "2017-01-31"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/hkex-market/services/circulars-and-notices/participant-and-members-circulars/sehk/2016/ct01716e",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/017/16, securities market holiday schedule for 2017: third and fourth days. Half-day eve 27 January 2017.",
+          "half_day_eve": "2017-01-27"
+        },
+        {
+          "anchor_date": "2018-02-16",
+          "window_start": "2018-02-16",
+          "window_end": "2018-02-19",
+          "holiday_dates": [
+            "2018-02-16",
+            "2018-02-19"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2017/CT03817E.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/038/17, securities market holiday schedule for 2018. Half-day eve 15 February 2018.",
+          "half_day_eve": "2018-02-15"
+        },
+        {
+          "anchor_date": "2019-02-05",
+          "window_start": "2019-02-05",
+          "window_end": "2019-02-07",
+          "holiday_dates": [
+            "2019-02-05",
+            "2019-02-06",
+            "2019-02-07"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2018/CT05318E.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/053/18, securities market holiday schedule for 2019. Half-day eve 4 February 2019.",
+          "half_day_eve": "2019-02-04"
+        },
+        {
+          "anchor_date": "2020-01-27",
+          "window_start": "2020-01-27",
+          "window_end": "2020-01-28",
+          "holiday_dates": [
+            "2020-01-27",
+            "2020-01-28"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2019/ce_SEHK_CT_044_2019.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/044/19, securities market holiday schedule for 2020: third and fourth days. Half-day eve 24 January 2020.",
+          "half_day_eve": "2020-01-24"
+        },
+        {
+          "anchor_date": "2021-02-12",
+          "window_start": "2021-02-12",
+          "window_end": "2021-02-15",
+          "holiday_dates": [
+            "2021-02-12",
+            "2021-02-15"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2020/ce_SEHK_CT_038_2020.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/038/20, securities market holiday schedule for 2021. Half-day eve 11 February 2021.",
+          "half_day_eve": "2021-02-11"
+        },
+        {
+          "anchor_date": "2022-02-01",
+          "window_start": "2022-02-01",
+          "window_end": "2022-02-03",
+          "holiday_dates": [
+            "2022-02-01",
+            "2022-02-02",
+            "2022-02-03"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2021/ce_SEHK_CT_082_2021.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/082/21, securities market holiday schedule for 2022. Half-day eve 31 January 2022.",
+          "half_day_eve": "2022-01-31"
+        },
+        {
+          "anchor_date": "2023-01-23",
+          "window_start": "2023-01-23",
+          "window_end": "2023-01-25",
+          "holiday_dates": [
+            "2023-01-23",
+            "2023-01-24",
+            "2023-01-25"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2022/ce_SEHK_CT_058_2022.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/058/22, securities market holiday schedule for 2023: second, third, and fourth days. The circular says there is no half-day trading day in 2023."
+        },
+        {
+          "anchor_date": "2024-02-12",
+          "window_start": "2024-02-12",
+          "window_end": "2024-02-13",
+          "holiday_dates": [
+            "2024-02-12",
+            "2024-02-13"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2023/ce_SEHK_CT_079_2023.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/079/23, securities market holiday schedule for 2024: third and fourth days. Half-day eve 9 February 2024.",
+          "half_day_eve": "2024-02-09"
+        },
+        {
+          "anchor_date": "2025-01-29",
+          "window_start": "2025-01-29",
+          "window_end": "2025-01-31",
+          "holiday_dates": [
+            "2025-01-29",
+            "2025-01-30",
+            "2025-01-31"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2024/ce_SEHK_CT_063_2024.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/063/24, securities market holiday schedule for 2025. Half-day eve 28 January 2025.",
+          "half_day_eve": "2025-01-28"
+        },
+        {
+          "anchor_date": "2026-02-17",
+          "window_start": "2026-02-17",
+          "window_end": "2026-02-19",
+          "holiday_dates": [
+            "2026-02-17",
+            "2026-02-18",
+            "2026-02-19"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/ce_SEHK_CT_075_2025.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/075/25, securities market holiday schedule for 2026. Half-day eve 16 February 2026.",
+          "half_day_eve": "2026-02-16"
+        },
+        {
+          "anchor_date": "2027-02-08",
+          "window_start": "2027-02-08",
+          "window_end": "2027-02-09",
+          "holiday_dates": [
+            "2027-02-08",
+            "2027-02-09"
+          ],
+          "source_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_077_2026.pdf",
+          "kind": "hkex_full_closure",
+          "note": "SEHK circular CT/077/26, securities market holiday schedule for 2027: third and fourth days. Half-day eve 5 February 2027.",
+          "half_day_eve": "2027-02-05"
+        }
+      ]
+    }
+  ]
+}

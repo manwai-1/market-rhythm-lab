@@ -103,7 +103,7 @@ export function sampleCaption(
   overlay: boolean,
 ): string {
   if (!overlay) return `事件次數：全樣本 n=${counts.full}`;
-  return `事件次數：全樣本 n=${counts.full} 前半段 n=${counts.first} · 後半段 n=${counts.second}`;
+  return `事件次數：前半段 n=${counts.first} · 後半段 n=${counts.second}`;
 }
 
 export function percentDomain(values: number[]): { domain: [number, number]; ticks: number[] } {

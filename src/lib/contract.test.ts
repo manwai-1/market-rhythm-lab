@@ -117,6 +117,8 @@ describe("event curves", () => {
     expect(selected.series[0]?.points[0]?.cumulative_return).toBe(0.05);
     expect(selected.series[0]?.points[0]?.cumulative_return).not.toBe(0.01);
     expect(sampleCaption({ full: 3, first: 1, second: 2 }, false)).toBe("事件次數：全樣本 n=3");
+    expect(sampleCaption({ full: 176, first: 86, second: 90 }, true)).toBe("事件次數：前半段 n=86 · 後半段 n=90");
+    expect(sampleCaption({ full: 83, first: 40, second: 43 }, true)).toBe("事件次數：前半段 n=40 · 後半段 n=43");
   });
 
   it("refuses to approximate a missing quad series", () => {
